@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:58:51",
+  "generated": "2026-11-29T14:59:22",
   "candidates": [
     {
       "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
@@ -60,12 +60,22 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Western Sydney International Airport unveils premium passenger experience with new Rayleigh Lounge",
-      "link": "https://www.futuretravelexperience.com/2026/11/western-sydney-international-airport-unveils-premium-passenger-experience-with-new-rayleigh-lounge/",
-      "published": "Thu, 26 Nov 2026 11:41:00 +0000",
+      "title": "Dubai awards AED 56.5bn in contracts for Al Maktoum International Airport",
+      "link": "https://www.constructionweekonline.com/people/appointments/dubai-awards-aed-56-5bn-in-contracts-for-al-maktoum-international-airport",
+      "published": "Thu, 26 Nov 2026 09:29:21 +0000",
+      "source": "Construction Week Online",
+      "matched_projects": [
+        "ME-AE-DWC-EXP"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Brisbane Airport unveils major retail expansion as part of $5 billion Future BNE transformation",
+      "link": "https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",
+      "published": "Sun, 29 Nov 2026 07:51:13 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
-        "AU-NSW-WSI-OPEN"
+        "AU-QLD-BNE-MP26"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
