@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T14:59:22",
+  "generated": "2026-11-30T18:15:57",
   "candidates": [
     {
       "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
@@ -22,8 +22,8 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Port Polska awards JSK Architects contract to design new airport’s air traffic control tower",
-      "link": "https://www.internationalairportreview.com/port-polska-awards-jsk-architects-contract-to-design-new-airports-air-traffic-control-tower/2137123.article",
+      "title": "Zurich Airport opens first of two new rapid exit taxiways on runway 34",
+      "link": "https://www.internationalairportreview.com/zurich-airport-opens-first-of-two-new-rapid-exit-taxiways-on-runway-34/2137131.article",
       "published": "",
       "source": "International Airport Review (homepage)",
       "matched_projects": [
@@ -60,22 +60,22 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Dubai awards AED 56.5bn in contracts for Al Maktoum International Airport",
-      "link": "https://www.constructionweekonline.com/people/appointments/dubai-awards-aed-56-5bn-in-contracts-for-al-maktoum-international-airport",
-      "published": "Thu, 26 Nov 2026 09:29:21 +0000",
-      "source": "Construction Week Online",
-      "matched_projects": [
-        "ME-AE-DWC-EXP"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
       "title": "Brisbane Airport unveils major retail expansion as part of $5 billion Future BNE transformation",
       "link": "https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",
       "published": "Sun, 29 Nov 2026 07:51:13 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
         "AU-QLD-BNE-MP26"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
+      "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
+      "published": "Mon, 23 Nov 2026 14:54:12 +0000",
+      "source": "ACI World",
+      "matched_projects": [
+        "EU-ES-BCN-DORA3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
