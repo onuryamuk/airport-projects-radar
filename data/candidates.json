@@ -1,6 +1,14 @@
 {
-  "generated": "2026-11-30T18:15:57",
+  "generated": "2026-12-02T01:05:36",
   "candidates": [
+    {
+      "title": "Milan Malpensa invests €100m in Terminal 1 expansion",
+      "link": "https://www.passengerterminaltoday.com/news/construction-architecture/milan-malpensa-invests-e100m-in-terminal-1-expansion.html",
+      "published": "Tue, 01 Dec 2026 12:27:42 +0000",
+      "source": "Passenger Terminal Today",
+      "matched_projects": [],
+      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
+    },
     {
       "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
       "link": "https://www.passengerterminaltoday.com/news/airport/yougov-poll-for-heathrow-finds-68-of-surveyed-mps-back-third-runway.html",
@@ -22,12 +30,13 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Zurich Airport opens first of two new rapid exit taxiways on runway 34",
-      "link": "https://www.internationalairportreview.com/zurich-airport-opens-first-of-two-new-rapid-exit-taxiways-on-runway-34/2137131.article",
+      "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
+      "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
       "published": "",
       "source": "International Airport Review (homepage)",
       "matched_projects": [
-        "EU-CH-ZRH-DOCKA"
+        "EU-GB-LHR-R3",
+        "AU-WA-PER-MP26"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
