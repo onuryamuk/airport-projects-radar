@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-02T01:05:36",
   "candidates": [
     {
       "title": "Milan Malpensa invests €100m in Terminal 1 expansion",
@@ -69,16 +68,6 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Brisbane Airport unveils major retail expansion as part of $5 billion Future BNE transformation",
-      "link": "https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",
-      "published": "Sun, 29 Nov 2026 07:51:13 +0000",
-      "source": "Future Travel Experience",
-      "matched_projects": [
-        "AU-QLD-BNE-MP26"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
       "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
       "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
       "published": "Mon, 23 Nov 2026 14:54:12 +0000",
@@ -98,5 +87,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-03T06:08:40"
 }
