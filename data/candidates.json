@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-04T14:16:03",
   "candidates": [
     {
       "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
@@ -74,6 +73,16 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
+      "title": "Frankfurt Airport launches chef-led culinary concept to elevate passenger experience",
+      "link": "https://www.futuretravelexperience.com/2026/12/frankfurt-airport-launches-chef-led-culinary-concept-to-elevate-passenger-experience/",
+      "published": "Sat, 05 Dec 2026 12:11:23 +0000",
+      "source": "Future Travel Experience",
+      "matched_projects": [
+        "EU-DE-FRA-T3"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
       "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
       "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
       "published": "Mon, 23 Nov 2026 14:54:12 +0000",
@@ -93,5 +102,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-05T15:09:41"
 }
