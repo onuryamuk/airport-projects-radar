@@ -1,14 +1,5 @@
 {
-  "generated": "2026-12-09T19:54:39",
   "candidates": [
-    {
-      "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
-      "link": "https://www.passengerterminaltoday.com/news/displays-signage/pittsburgh-international-to-display-t-rex-cast-in-new-terminals-pre-security-area.html",
-      "published": "Fri, 04 Dec 2026 10:33:15 +0000",
-      "source": "Passenger Terminal Today",
-      "matched_projects": [],
-      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
-    },
     {
       "title": "The Changi experience: Inside one of aviation’s most recognised brands",
       "link": "https://www.internationalairportreview.com/the-changi-experience-inside-one-of-aviations-most-recognised-brands/1671478.article",
@@ -18,14 +9,6 @@
         "AP-SG-SIN-T5"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "Melbourne Airport opens two new taxiways, completing A$400 million expansion ahead of terminal works",
-      "link": "https://www.internationalairportreview.com/melbourne-airport-opens-two-new-taxiways-completing-a400-million-expansion-ahead-of-terminal-works/2137198.article",
-      "published": "",
-      "source": "International Airport Review (homepage)",
-      "matched_projects": [],
-      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
     },
     {
       "title": "AI in Action: Enhancing Ground Operations at Frankfurt Airport",
@@ -83,5 +66,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-10T21:55:25"
 }
