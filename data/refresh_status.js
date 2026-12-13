@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-12T21:29:53+00:00",
+  "last_scan": "2026-12-13T20:51:55+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (Windows Task Scheduler)",
   "feeds": [
@@ -160,6 +160,7 @@ window.AMI_REFRESH = {
     "AU-VIC-MEL-RWY3",
     "AU-VIC-MEL-BAGS",
     "AU-WA-PER-MP26",
+    "AU-QLD-BNE-MP26",
     "AU-SA-ADL-FLIGHT"
   ],
   "note": "Scan time is when sources were checked. A project's latest substantive update is the date of its most recent material development and changes only when an analyst records one."
