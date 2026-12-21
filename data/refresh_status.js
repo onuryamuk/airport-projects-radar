@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-20T11:35:18+00:00",
+  "last_scan": "2026-12-21T14:08:03+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (Windows Task Scheduler)",
   "feeds": [
