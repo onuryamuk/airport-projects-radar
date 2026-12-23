@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-22T13:25:44",
   "candidates": [
     {
       "title": "The Changi experience: Inside one of aviation’s most recognised brands",
@@ -10,6 +9,14 @@
         "AP-SG-SIN-T5"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Building a new airport: the challenge is the first week",
+      "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/building-a-new-airport-the-challenge-is-the-first-week/2975377.article",
+      "published": "",
+      "source": "International Airport Review (homepage)",
+      "matched_projects": [],
+      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
     },
     {
       "title": "Strabag, NDI Group land road contracts worth $201m for Poland’s new airport",
@@ -47,5 +54,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-23T13:02:34"
 }
