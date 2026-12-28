@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-27T12:37:15+00:00",
+  "last_scan": "2026-12-28T15:29:43+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (Windows Task Scheduler)",
   "feeds": [
@@ -117,17 +117,16 @@ window.AMI_REFRESH = {
     }
   ],
   "candidates_pending": 7,
-  "new_signals_this_run": 1,
+  "new_signals_this_run": 0,
   "new_unmatched_this_run": 0,
-  "projects_with_new_signals": [
-    "AP-NZ-AKL-DJT"
-  ],
+  "projects_with_new_signals": [],
   "stale_projects": [
     "EU-PL-CPK",
     "EU-ES-MAD-DORA3",
     "EU-ES-BCN-DORA3",
     "EU-IE-DUB-INFRA",
     "EU-CH-ZRH-DOCKA",
+    "EU-RO-OTP-T3",
     "EU-IT-FCO-DEVPLAN",
     "EU-DE-FRA-T3",
     "ME-KW-KWI-T2",
